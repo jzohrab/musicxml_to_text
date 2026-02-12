@@ -15,7 +15,11 @@ def chords_by_measure(xml_path: Path):
             for h in measure.getElementsByClass(harmony.ChordSymbol)
         ]
         chords = [
-            c.replace("m7 alter b5", "m7b5")
+            (
+                c
+                .replace("m7 alter b5", "m7b5")
+                .replace("-", "\u266d")
+            )
             for c in chords
         ]
         measures_output.append(" ".join(chords))

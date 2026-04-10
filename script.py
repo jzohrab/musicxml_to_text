@@ -9,6 +9,8 @@ def chords_by_measure(xml_path: Path):
 
     measures_output = []
 
+    flat_symbol = "\u266d" # flat, not just plain 'b' character
+
     for measure in part.getElementsByClass('Measure'):
         chords = [
             h.figure
@@ -17,8 +19,12 @@ def chords_by_measure(xml_path: Path):
         chords = [
             (
                 c
-                .replace("m7 alter b5", "m7b5")
-                .replace("-", "\u266d")
+                .replace("m7 alter b5", f"m7{flat_symbol}5")
+                .replace("7 add b9", f"7{flat_symbol}9")
+                .replace("7 add #9", "7#9")
+                .replace("7 add #11", "7#11")
+                .replace("7 add b13", f"7{flat_symbol}13")
+                .replace("-", flat_symbol)
             )
             for c in chords
         ]

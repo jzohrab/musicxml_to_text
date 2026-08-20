@@ -9,8 +9,8 @@ Using a musicxml file exported from iReal Pro:
 ```
 $ python script.py ~/Downloads/*.musicxml
 
-/Users/jeff/Downloads/St. Thomas.musicxml
-Cmaj7 F7 | Em7 A7 | Dm7 G7 | C6 | Cmaj7 F7 | ... [etc, snipped ]
+/Users/jeff/Downloads/How High The Moon.musicxml
+GΔ7 | GΔ7 | G-7 | C7 | FΔ7 | FΔ7 | F-7 | B♭7 ... [etc, snipped ]
 ```
 
 ## Install
